@@ -55,7 +55,6 @@ public class BoardController {
    public ResponseEntity<?> pagingList(@RequestParam(name="page", defaultValue = "0") int page,
 		   			@RequestParam(name="size", defaultValue = "10") int size) {  
 	   //프론트에서 몇페이지로 넘어오는걸 받는지, 단순파라미터로 하나씩 넘어옴-> requestparam , defaultvalue : 페이지 처음들어갈때 페이지값 x -> default로 value 넣어줌
-	   
 	   //page-> 사용자가 요청한 페이지번호, size->한페이지당 보여질 글의 갯수
 	   if(page < 0) {
 		   page = 0;	   

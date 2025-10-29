@@ -47,7 +47,7 @@ public class AuthController {
 //		return ResponseEntity.ok("회원가입 성공!"); //가입성공 -> 성공메시지
 //		//return ResponseEntity.ok(req); //가입성공 후 해당 엔티티 반환
 //	}
-//	
+	
 	
 	
 	//validation 적용 회원가입 (빈칸 입력 방지, 최소 4글자 이상)
